@@ -1,0 +1,19 @@
+# Virtual environments
+onnx_env/
+myenv/
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac junk
+.DS_Store
+
+# Secrets
+*.enz
+
+

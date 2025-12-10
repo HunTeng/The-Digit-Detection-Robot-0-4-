@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "Dataset"
+		},
+		{
+			"path": "myenv"
+		},
+		{
+			"path": "onnx_env"
+		}
+	]
+}
